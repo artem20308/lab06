@@ -1,0 +1,1 @@
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/_CPack_Packages/Linux/TGZ/lab3-0.1.0.0-Linux/bin/solver
