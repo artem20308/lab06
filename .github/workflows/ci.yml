@@ -1,0 +1,76 @@
+name: Release packages
+
+permissions:
+  contents: write
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      matrix:
+        include:
+
+          - os: ubuntu-latest
+            generator: DEB;RPM
+            install_cmd: sudo apt-get update && sudo apt-get install -y rpm
+
+          - os: macos-latest
+            generator: DragNDrop
+            install_cmd: ""
+
+          - os: windows-latest
+            generator: WIX
+            install_cmd: choco install wixtoolset -y
+
+    steps:
+
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        if: matrix.install_cmd != ''
+        run: ${{ matrix.install_cmd }}
+
+      - name: Configure
+        run: cmake -B _build -DCPACK_GENERATOR="${{ matrix.generator }}"
+
+      - name: Build
+        run: cmake --build _build --config Release
+
+      - name: Package
+        run: cpack --config _build/CPackConfig.cmake
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: packages-${{ matrix.os }}
+          path: |
+            _build/*.deb
+            _build/*.rpm
+            _build/*.msi
+            _build/*.dmg
+
+  release:
+
+    needs: build
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/**/*
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
