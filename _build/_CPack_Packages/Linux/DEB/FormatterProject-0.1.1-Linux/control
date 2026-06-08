@@ -1,9 +1,0 @@
-Architecture: arm64
-Description: FormatterProject built using CMake
-Maintainer: student@example.com
-Package: formatterproject
-Priority: optional
-Section: devel
-Version: 0.1.1
-Installed-Size: 67
-

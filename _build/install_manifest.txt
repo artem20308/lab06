@@ -1,6 +1,0 @@
-/usr/bin/solver
-/usr/bin/hello_world
-/usr/lib/libformatter.a
-/usr/lib/libformatter_ex.a
-/usr/lib/libsolver_lib.a
-/usr/bin/solver

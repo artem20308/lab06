@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/solver.dir/equation.cpp.o -o solver   -L/home/ubuntu/Desktop/artem20308/workspace/lab03/solver_lib/formatter  -Wl,-rpath,/home/ubuntu/Desktop/artem20308/workspace/lab03/solver_lib/formatter ../formatter_ex_lib/libformatter_ex.a ../solver_lib/libsolver_lib.a ../formatter_lib/libformatter.a 
