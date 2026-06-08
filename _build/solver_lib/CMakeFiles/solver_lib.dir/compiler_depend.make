@@ -17,7 +17,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
   /usr/include/aarch64-linux-gnu/gnu/stubs.h \
   /usr/include/aarch64-linux-gnu/gnu/stubs-lp64.h \
   /usr/include/aarch64-linux-gnu/c++/11/bits/cpu_defines.h \
-  /usr/include/c++/11/pstl/pstl_config.h \
   /usr/include/c++/11/bits/exception.h \
   /usr/include/c++/11/bits/exception_ptr.h \
   /usr/include/c++/11/bits/exception_defines.h \
@@ -124,9 +123,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
   /usr/include/c++/11/ext/alloc_traits.h \
   /usr/include/c++/11/bits/alloc_traits.h \
   /usr/include/c++/11/bits/stl_construct.h \
-  /usr/include/c++/11/string_view \
-  /usr/include/c++/11/bits/functional_hash.h \
-  /usr/include/c++/11/bits/string_view.tcc \
   /usr/include/c++/11/ext/string_conversions.h \
   /usr/include/c++/11/cstdlib \
   /usr/include/stdlib.h \
@@ -158,6 +154,7 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/aarch64-linux-gnu/bits/types/error_t.h \
   /usr/include/c++/11/bits/charconv.h \
+  /usr/include/c++/11/bits/functional_hash.h \
   /usr/include/c++/11/bits/basic_string.tcc \
   /usr/include/c++/11/cmath \
   /usr/include/math.h \
@@ -169,32 +166,8 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
   /usr/include/aarch64-linux-gnu/bits/mathcalls-helper-functions.h \
   /usr/include/aarch64-linux-gnu/bits/mathcalls.h \
   /usr/include/aarch64-linux-gnu/bits/mathcalls-narrow.h \
-  /usr/include/aarch64-linux-gnu/bits/iscanonical.h \
-  /usr/include/c++/11/bits/specfun.h \
-  /usr/include/c++/11/limits \
-  /usr/include/c++/11/tr1/gamma.tcc \
-  /usr/include/c++/11/tr1/special_function_util.h \
-  /usr/include/c++/11/tr1/bessel_function.tcc \
-  /usr/include/c++/11/tr1/beta_function.tcc \
-  /usr/include/c++/11/tr1/ell_integral.tcc \
-  /usr/include/c++/11/tr1/exp_integral.tcc \
-  /usr/include/c++/11/tr1/hypergeometric.tcc \
-  /usr/include/c++/11/tr1/legendre_function.tcc \
-  /usr/include/c++/11/tr1/modified_bessel_func.tcc \
-  /usr/include/c++/11/tr1/poly_hermite.tcc \
-  /usr/include/c++/11/tr1/poly_laguerre.tcc \
-  /usr/include/c++/11/tr1/riemann_zeta.tcc
+  /usr/include/aarch64-linux-gnu/bits/iscanonical.h
 
-
-/usr/include/c++/11/tr1/poly_hermite.tcc:
-
-/usr/include/c++/11/tr1/legendre_function.tcc:
-
-/usr/include/c++/11/tr1/beta_function.tcc:
-
-/usr/include/c++/11/tr1/gamma.tcc:
-
-/usr/include/c++/11/bits/specfun.h:
 
 /usr/include/aarch64-linux-gnu/bits/mathcalls-narrow.h:
 
@@ -208,7 +181,7 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/bits/basic_string.tcc:
 
-/usr/include/c++/11/tr1/ell_integral.tcc:
+/usr/include/c++/11/bits/functional_hash.h:
 
 /usr/include/asm-generic/errno.h:
 
@@ -224,8 +197,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/aarch64-linux-gnu/bits/types/__fpos64_t.h:
 
-/usr/include/c++/11/tr1/bessel_function.tcc:
-
 /usr/include/aarch64-linux-gnu/bits/types/__fpos_t.h:
 
 /usr/include/stdio.h:
@@ -233,8 +204,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 /usr/include/c++/11/bits/std_abs.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/sigset_t.h:
-
-/usr/include/c++/11/tr1/modified_bessel_func.tcc:
 
 /usr/include/aarch64-linux-gnu/sys/select.h:
 
@@ -244,13 +213,7 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/aarch64-linux-gnu/sys/types.h:
 
-/usr/include/c++/11/tr1/riemann_zeta.tcc:
-
-/usr/include/aarch64-linux-gnu/bits/waitstatus.h:
-
-/usr/include/aarch64-linux-gnu/bits/waitflags.h:
-
-/usr/include/stdlib.h:
+/usr/include/aarch64-linux-gnu/bits/types/locale_t.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/FILE.h:
 
@@ -262,6 +225,8 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/aarch64-linux-gnu/bits/wchar.h:
 
+/usr/include/aarch64-linux-gnu/bits/waitflags.h:
+
 /usr/include/aarch64-linux-gnu/bits/timex.h:
 
 /usr/include/c++/11/bits/nested_exception.h:
@@ -271,8 +236,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 /usr/include/aarch64-linux-gnu/bits/types/struct_tm.h:
 
 /usr/include/c++/11/stdexcept:
-
-/usr/include/aarch64-linux-gnu/bits/types/locale_t.h:
 
 /usr/include/c++/11/debug/assertions.h:
 
@@ -298,15 +261,7 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/ext/new_allocator.h:
 
-/usr/include/c++/11/tr1/poly_laguerre.tcc:
-
-/usr/include/c++/11/cstdlib:
-
-/usr/include/c++/11/bits/stl_iterator_base_types.h:
-
 /usr/include/aarch64-linux-gnu/bits/pthreadtypes.h:
-
-/usr/include/c++/11/tr1/special_function_util.h:
 
 /usr/include/c++/11/bits/postypes.h:
 
@@ -338,8 +293,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/bits/predefined_ops.h:
 
-/usr/include/c++/11/limits:
-
 /usr/include/aarch64-linux-gnu/c++/11/bits/cpu_defines.h:
 
 /usr/include/locale.h:
@@ -360,8 +313,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/bits/exception_defines.h:
 
-/usr/include/c++/11/string_view:
-
 /usr/include/c++/11/ext/type_traits.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/__mbstate_t.h:
@@ -369,8 +320,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 /usr/include/aarch64-linux-gnu/bits/select.h:
 
 /usr/include/aarch64-linux-gnu/bits/timesize.h:
-
-/usr/include/c++/11/bits/string_view.tcc:
 
 /usr/lib/gcc/aarch64-linux-gnu/11/include/stdarg.h:
 
@@ -394,19 +343,11 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/typeinfo:
 
-/usr/include/c++/11/bits/ptr_traits.h:
-
 /usr/include/c++/11/bits/stl_iterator.h:
 
+/usr/include/c++/11/bits/ptr_traits.h:
+
 /usr/include/c++/11/new:
-
-/usr/include/aarch64-linux-gnu/bits/libm-simd-decl-stubs.h:
-
-/usr/include/aarch64-linux-gnu/bits/math-vector.h:
-
-../solver_lib/solver.cpp:
-
-/usr/include/c++/11/bits/alloc_traits.h:
 
 /usr/include/wchar.h:
 
@@ -442,8 +383,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/aarch64-linux-gnu/c++/11/bits/gthr-default.h:
 
-/usr/include/c++/11/tr1/exp_integral.tcc:
-
 /usr/include/c++/11/bits/stl_construct.h:
 
 /usr/include/alloca.h:
@@ -477,8 +416,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 /usr/include/c++/11/debug/debug.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/struct_sched_param.h:
-
-/usr/include/c++/11/tr1/hypergeometric.tcc:
 
 /usr/include/c++/11/bits/localefwd.h:
 
@@ -520,8 +457,6 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/aarch64-linux-gnu/bits/types/struct_timeval.h:
 
-/usr/include/c++/11/pstl/pstl_config.h:
-
 /usr/include/c++/11/bits/allocator.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/clockid_t.h:
@@ -550,4 +485,18 @@ solver_lib/CMakeFiles/solver_lib.dir/solver.cpp.o: ../solver_lib/solver.cpp \
 
 /usr/include/c++/11/ext/alloc_traits.h:
 
-/usr/include/c++/11/bits/functional_hash.h:
+/usr/include/aarch64-linux-gnu/bits/libm-simd-decl-stubs.h:
+
+/usr/include/aarch64-linux-gnu/bits/math-vector.h:
+
+../solver_lib/solver.cpp:
+
+/usr/include/c++/11/bits/alloc_traits.h:
+
+/usr/include/c++/11/bits/stl_iterator_base_types.h:
+
+/usr/include/c++/11/cstdlib:
+
+/usr/include/stdlib.h:
+
+/usr/include/aarch64-linux-gnu/bits/waitstatus.h:

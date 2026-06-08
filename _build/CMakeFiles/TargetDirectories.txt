@@ -1,5 +1,6 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/CMakeFiles/list_install_components.dir
@@ -9,6 +10,7 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/formatter.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_lib/CMakeFiles/list_install_components.dir
@@ -18,6 +20,7 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/formatter_ex.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/formatter_ex_lib/CMakeFiles/list_install_components.dir
@@ -27,6 +30,7 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/solver_lib.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_lib/CMakeFiles/list_install_components.dir
@@ -36,6 +40,7 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/hello_world.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/hello_world_application/CMakeFiles/list_install_components.dir
@@ -45,6 +50,7 @@
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/solver.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/package.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/package_source.dir
+/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/test.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/edit_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/rebuild_cache.dir
 /home/ubuntu/Desktop/artem20308/workspace/projects/lab06/_build/solver_application/CMakeFiles/list_install_components.dir

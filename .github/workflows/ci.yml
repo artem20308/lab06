@@ -1,4 +1,4 @@
-name: Release packages
+name: ci packages
 
 permissions:
   contents: write

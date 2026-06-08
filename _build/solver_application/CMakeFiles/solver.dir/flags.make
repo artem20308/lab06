@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/formatter_ex_lib -I/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/formatter_lib -I/home/ubuntu/Desktop/artem20308/workspace/projects/lab06/solver_lib
 
-CXX_FLAGS = 
+CXX_FLAGS = -std=gnu++11
 
