@@ -36,7 +36,7 @@ ctest --test-dir _build --output-on-failure
 cmake --build _build --target package
 ```
 ### Настройка GitHub Actions
-Был создан workflow .github/workflows/release.yml, который Выполняет:
+Был создан workflow .github/workflows/ci.yml, который Выполняет:
 сборку проекта
 упаковку через CPack
 создание релиза GitHub

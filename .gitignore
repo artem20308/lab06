@@ -1,21 +1,4 @@
-# Build directories
-_build/
-build/
-
-# CMake
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-Testing/
-
-# Compiled objects
-*.o
-*.a
-*.so
-
-# Packages
-*.zip
-*.tar.gz
-*.deb
-*.rpm
+*build*/
+*install*/
+*.swp
+.idea/

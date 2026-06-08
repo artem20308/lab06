@@ -1,18 +1,18 @@
 #include <iostream>
-#include <string>
 
 #include "formatter_ex.h"
 #include "solver.h"
 
 int main()
 {
-    // фиксированные коэффициенты (чтобы CTest не зависал)
-    float a = 1.0f;
-    float b = -3.0f;
-    float c = 2.0f;
+    float a = 0;
+    float b = 0;
+    float c = 0;
 
-    float x1 = 0.0f;
-    float x2 = 0.0f;
+    std::cin >> a >> b >> c;
+
+    float x1 = 0;
+    float x2 = 0;
 
     try
     {
